@@ -6,7 +6,7 @@ seo_title: About
 description: Learn more about my background and experience.
 ---
 
-You can customize the about page heading and disable social links if desired. The rest of the content can be added with markdown. Please see [Github](https://github.com/wjh18/hugo-liftoff) for a full list of features and documentation.
+You can customize the about page heading and disable social links if desired. The rest of the content can be added with markdown. Please see [Github](https://github.com/ajfite/hugo-liftoff) for a full list of features and documentation.
 
 ## Who am I?
 
