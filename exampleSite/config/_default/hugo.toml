@@ -6,8 +6,12 @@ title = 'Example Site' # Site title used throughout site
 ### SEO, Analytics & 3rd-party
 enableRobotsTXT = true # To overwrite the theme's robots.txt, add your own in the /layouts/ directory
 rssLimit = -1 # -1 is unlimited RSS entries
-# googleAnalytics = '' # Enter GA tracking ID to enable GA4
-# disqusShortname = '' # Enter Disqus shortname to enable comments
+# To enable Google Analytics (GA4), add at the end of this file:
+# [services.googleAnalytics]
+#   id = '' # GA tracking ID
+# To enable Disqus comments, add at the end of this file:
+# [services.disqus]
+#   shortname = ''
 
 ### Content & Publishing
 # Please see https://gohugo.io/getting-started/configuration/ for detailed explanations
@@ -136,12 +140,6 @@ theme = 'hugo-liftoff'
   [caches.assets]
     dir = ':resourceDir/_gen'
     maxAge = -1
-  [caches.getcsv]
-    dir = ':cacheDir/:project'
-    maxAge = -1
-  [caches.getjson]
-    dir = ':cacheDir/:project'
-    maxAge = -1
   [caches.images]
     dir = ':resourceDir/_gen'
     maxAge = -1
@@ -168,11 +166,11 @@ theme = 'hugo-liftoff'
   minifyOutput = false
   [minify.tdewolff]
     [minify.tdewolff.css]
-      keepCSS2 = true
+      version = 2
       precision = 0
     [minify.tdewolff.html]
       keepComments = false
-      keepConditionalComments = true
+      keepSpecialComments = true
       keepDefaultAttrVals = true
       keepDocumentTags = true
       keepEndTags = true

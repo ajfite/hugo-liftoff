@@ -6,6 +6,7 @@ resources
 .hugo_build.lock
 # Hugo Pipes
 /assets/jsconfig.json
+exampleSite/assets/jsconfig.json
 hugo_stats.json
 # Hugo executable may be added to repository
 hugo.exe
