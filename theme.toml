@@ -8,7 +8,7 @@ tags = ["blog", "responsive", "minimal", "personal", "light", "dark", "portfolio
 features = ["newsletter", "hero", "netlify", "seo", "schema", "rss", "comments", "google-tag-manager", "social-icons", "social-share", "subsections", "series", "submenu", "toc", "related-posts", "projects", "code-snippets", "custom-assets", "about-page"]
 
 [author]
-    name = AJ Fite"
+    name = "AJ Fite"
     homepage = "https://ajfite.com"
 
 [original]
