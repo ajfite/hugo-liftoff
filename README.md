@@ -8,13 +8,13 @@ Hugo Liftoff is a minimal blog/portfolio theme with a focus on content creation 
 
 ## Documentation
 
-The full documentation is hosted on wjh18's repo [Github Wiki](https://github.com/wjh18/hugo-liftoff/wiki).
+The original full documentation is hosted on wjh18's repo [Github Wiki](https://github.com/wjh18/hugo-liftoff/wiki).
 
 This fork currently does not have separate documentation, DO NOT OPEN ANY ISSUES ON THE wjh18 REPO IF YOU ARE USING THIS REPO.  Documentation on the original repo will not reflect the changes in this fork.
 
 ## Demo Site
 
-There is a [demo of the original theme](https://hugo-liftoff.netlify.app/) available.  There is currently no demo of this fork, I'll try setting that up soon(tm).
+There is a [demo of this theme](https://ajfite.github.io/hugo-liftoff/) available.  This reflects the latest version of this fork on master.
 
 ## Notable Features
 
