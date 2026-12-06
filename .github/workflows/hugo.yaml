@@ -9,7 +9,7 @@ env:
 on:
   push:
     branches:
-      - main
+      - master
   workflow_dispatch:
 permissions:
   contents: read
@@ -131,7 +131,7 @@ jobs:
         uses: actions/upload-pages-artifact@v5
         with:
           include-hidden-files: false
-          path: ./public
+          path: ./exampleSite/public
   deploy:
     runs-on: ubuntu-latest
     needs: build
