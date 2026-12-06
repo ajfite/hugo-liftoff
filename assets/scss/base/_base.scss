@@ -1,3 +1,5 @@
+@use "../abstracts/mixins";
+
 // -----------------------------------------------------------------------------
 // This file contains very basic styles.
 // -----------------------------------------------------------------------------
@@ -44,34 +46,34 @@ a {
   color: var(--color-primary);
   text-decoration: none;
 
-  @include on-event {
+  @include mixins.on-event {
     color: var(--color-text);
     text-decoration: underline;
   }
 }
 
 h1 {
-  @include font-size('xl');
+  @include mixins.font-size('xl');
 }
 
 h2 {
-  @include font-size('lg');
+  @include mixins.font-size('lg');
 }
 
 h3 {
-  @include font-size('md');
+  @include mixins.font-size('md');
 }
 
 h4 {
-  @include font-size('base');
+  @include mixins.font-size('base');
 }
 
 h5 {
-  @include font-size('sm');
+  @include mixins.font-size('sm');
 }
 
 h6 {
-  @include font-size('sm');
+  @include mixins.font-size('sm');
 }
 
 table {
@@ -166,7 +168,7 @@ form {
     background-color: var(--color-contrast-lower);
     color: var(--color-contrast-high);
 
-    @include respond-to('small') {
+    @include mixins.respond-to('small') {
       padding: 15px 12px;
       min-width: 250px;
     }

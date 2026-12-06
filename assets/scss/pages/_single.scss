@@ -1,3 +1,6 @@
+@use "../abstracts/mixins";
+@use "../abstracts/variables";
+
 .single-feature-img {
   display: flex;
 
@@ -26,8 +29,8 @@
   @extend .container;
   max-width: 900px;
 
-  @include respond-to('x-large') {
-    max-width: $max-width;
+  @include mixins.respond-to('x-large') {
+    max-width: variables.$max-width;
     display: grid;
     grid-template-columns: 1fr 15em;
     gap: 1rem;
@@ -39,7 +42,7 @@
 }
 
 .series {
-  @include font-size('base');
+  @include mixins.font-size('base');
   margin: 2rem 0;
 }
 
@@ -48,7 +51,7 @@
   border: 1px solid var(--color-primary);
   border-radius: 5px;
   padding: 0.3rem;
-  @include font-size('sm');
+  @include mixins.font-size('sm');
   font-weight: 500;
   margin-left: 10px;
 }
@@ -65,7 +68,7 @@
     border: 1px solid var(--color-contrast-medium-low);
     border-radius: 12px;
     padding: 10px;
-    @include font-size('base');
+    @include mixins.font-size('base');
     max-width: 300px;
     
     &:hover {
@@ -76,5 +79,5 @@
 }
 
 .related-posts {
-  @include font-size('base');
+  @include mixins.font-size('base');
 }

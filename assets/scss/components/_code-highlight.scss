@@ -1,3 +1,5 @@
+@use "../abstracts/mixins";
+
 .code-language {
   position: relative;
   padding: 6px 15px;    
@@ -6,7 +8,7 @@
   color: #7f7f7f;
   z-index: 1000;
   top: 25px;
-  @include font-size('base');
+  @include mixins.font-size('base');
 }
 
 .highlight > pre {

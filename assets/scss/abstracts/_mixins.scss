@@ -1,3 +1,6 @@
+@use "sass:map";
+@use "variables";
+
 // -----------------------------------------------------------------------------
 // This file contains all application-wide Sass mixins.
 // -----------------------------------------------------------------------------
@@ -40,9 +43,9 @@
 /// @require $breakpoints
 @mixin respond-to($breakpoint) {
   // If the key exists in the map
-  @if map-has-key($breakpoints, $breakpoint) {
+  @if map.has-key(variables.$breakpoints, $breakpoint) {
     // Prints a media query based on the value
-    @media (min-width: map-get($breakpoints, $breakpoint)) {
+    @media (min-width: map.get(variables.$breakpoints, $breakpoint)) {
       @content;
     }
   }
@@ -50,7 +53,7 @@
   // If the key doesn't exist in the map
   @else {
     @warn "Unfortunately, no value could be retrieved from `#{$breakpoint}`. "
-        + "Available breakpoints are: #{map-keys($breakpoints)}.";
+        + "Available breakpoints are: #{map.keys(variables.$breakpoints)}.";
   }
 }
 

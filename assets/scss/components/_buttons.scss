@@ -1,3 +1,5 @@
+@use "../abstracts/mixins";
+
 .btn-group {
   display: flex;
   column-gap: 15px;
@@ -8,13 +10,13 @@
   border: 1px solid var(--color-primary);
   padding: 0.4rem 0.7rem;
   display: inline-block;
-  @include font-size('base');
+  @include mixins.font-size('base');
 
-  @include respond-to('small') {
+  @include mixins.respond-to('small') {
     padding: 0.5rem 0.8rem;
   }
 
-  @include on-event() {
+  @include mixins.on-event() {
     text-decoration: none;
   }
 }

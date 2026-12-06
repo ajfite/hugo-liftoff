@@ -1,3 +1,5 @@
+@use "../abstracts/mixins";
+
 .pagination {
   list-style-type: none;
   display: flex;
@@ -6,7 +8,7 @@
   gap: 15px 10px;
   margin-top: 50px;
   padding: 0;
-  @include font-size('base');
+  @include mixins.font-size('base');
 }
 
 .page-link {
@@ -18,7 +20,7 @@
     color: var(--color-primary);
   }
 
-  @include on-event {
+  @include mixins.on-event {
     text-decoration: none;
   }
 }

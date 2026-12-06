@@ -1,47 +1,41 @@
 @charset "UTF-8";
 
 // 1. Configuration and helpers
-@import
-  'abstracts/variables',
-  'abstracts/functions',
-  'abstracts/mixins';
+@use 'abstracts/variables';
+@use 'abstracts/functions';
+@use 'abstracts/mixins';
 
 // 2. Vendors
-@import
-  'vendors/normalize';
+@use 'vendors/normalize';
 
 // 3. Base stuff
-@import
-  'base/base',
-  'base/fonts',
-  'base/typography',
-  'base/helpers';
+@use 'base/base';
+@use 'base/fonts';
+@use 'base/typography';
+@use 'base/helpers';
 
 // 4. Layout-related sections
-@import
-  'layout/header',
-  'layout/footer';
+@use 'layout/header';
+@use 'layout/footer';
 
 // 5. Components
-@import
-  'components/switch-theme',
-  'components/socials',
-  'components/buttons',
-  'components/newsletter',
-  'components/pagination',
-  'components/draft-label',
-  'components/clipboard',
-  'components/code-highlight',
-  'components/markdown',
-  'components/toc',
-  'components/page-header';
+@use 'components/switch-theme';
+@use 'components/socials';
+@use 'components/buttons';
+@use 'components/newsletter';
+@use 'components/pagination';
+@use 'components/draft-label';
+@use 'components/clipboard';
+@use 'components/code-highlight';
+@use 'components/markdown';
+@use 'components/toc';
+@use 'components/page-header';
 
 // 6. Page-specific styles
-@import
-  'pages/home',
-  'pages/contact',
-  'pages/single',
-  'pages/terms',
-  'pages/errors',
-  'pages/post-list',
-  'pages/project-list';
+@use 'pages/home';
+@use 'pages/contact';
+@use 'pages/single';
+@use 'pages/terms';
+@use 'pages/errors';
+@use 'pages/post-list';
+@use 'pages/project-list';

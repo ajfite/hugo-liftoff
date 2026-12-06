@@ -1,3 +1,5 @@
+@use "../abstracts/mixins";
+
 :root {
   /* style */
   --switch-width: 48px;
@@ -23,7 +25,7 @@
   top: 65px;
   right: 20px;
 
-  @include respond-to('m-large') {
+  @include mixins.respond-to('m-large') {
     position:relative;
     top: unset;
     right: unset;

@@ -1,3 +1,5 @@
+@use "../abstracts/mixins";
+
 .terms {
   display: flex;
   flex-wrap: wrap;
@@ -8,7 +10,7 @@
 .term {
   border: 1px solid var(--color-primary);
   border-radius: 20px;
-  @include font-size('sm');
+  @include mixins.font-size('sm');
   padding: 0.4rem 0.6rem;
   
   &:hover {
@@ -17,7 +19,7 @@
     color: var(--color-contrast-high);
   }
 
-  @include respond-to('small') {
+  @include mixins.respond-to('small') {
     padding: 0.5rem 0.7rem;
   }
 }

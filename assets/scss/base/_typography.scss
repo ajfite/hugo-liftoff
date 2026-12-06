@@ -1,3 +1,6 @@
+@use "../abstracts/mixins";
+@use "../abstracts/variables";
+
 // -----------------------------------------------------------------------------
 // This file contains typography styles.
 // -----------------------------------------------------------------------------
@@ -7,18 +10,18 @@
  */
  body {
   color: var(--color-text);
-  font: normal 125% / 1.4 $text-font-stack;
+  font: normal 125% / 1.4 variables.$text-font-stack;
 }
 
 .summary-text {
   font-weight: 300;
-  @include font-size('base');
+  @include mixins.font-size('base');
   color: var(--color-contrast-medium-high);
 }
 
 .meta-text {
   color: var(--color-contrast-medium);
-  @include font-size('sm');
+  @include mixins.font-size('sm');
   font-weight: 400;
   display: flex;
   flex-wrap: wrap;
@@ -27,5 +30,5 @@
 
 .fallback-text {
   color: var(--color-contrast-medium);
-  @include font-size('md');
+  @include mixins.font-size('md');
 }

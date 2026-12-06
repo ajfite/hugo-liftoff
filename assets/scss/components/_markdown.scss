@@ -1,5 +1,7 @@
+@use "../abstracts/mixins";
+
 .markdown {
-  @include font-size('base');
+  @include mixins.font-size('base');
 
   p > img, figure > img {      
     max-width: 100%;
@@ -12,7 +14,7 @@
   }
 
   figcaption {
-    @include font-size('sm');
+    @include mixins.font-size('sm');
     color: var(--color-contrast-medium);
     font-weight: 300;
   }

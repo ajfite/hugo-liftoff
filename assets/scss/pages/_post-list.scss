@@ -1,3 +1,5 @@
+@use "../abstracts/mixins";
+
 .post-entry {
   margin: 20px 0;
   max-width: 750px;
@@ -15,7 +17,7 @@
 .post-list-title {
   font-weight: 400;
   margin: 0;
-  @include font-size('md');
+  @include mixins.font-size('md');
 
   a {
     text-decoration: none;
